@@ -76,6 +76,8 @@
   .card img, .card video, .ph { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 14px; border: 3px solid var(--line); }
   .ph { border-style: dashed; display: grid; place-items: center; text-align: center; padding: 12px; color: var(--muted); font: .85rem var(--mono); }
   .chips { font: .8rem var(--mono); color: var(--green); }
+  .card.active { border-color: var(--pink); }
+  .badge { display: inline-block; font: 700 .75rem var(--mono); text-transform: uppercase; letter-spacing: .06em; color: #12122b; background: var(--pink); padding: 3px 10px; margin: 0 0 10px !important; }
   .card .links a { font: 700 .9rem var(--mono); text-transform: uppercase; }
 
   ul.plain { list-style: none; padding: 0; margin: 24px 0 0; }
@@ -174,6 +176,16 @@
       <h2>AJSGameDev</h2>
       <p class="muted">Games and tools I build in my own time.</p>
       <div class="grid">
+        <div class="card active">
+          <video src="media/bike-maintenance-xr.mp4" poster="images/bike-maintenance-xr.jpg" autoplay muted loop playsinline aria-label="Bike Maintenance XR in the PICO emulator: a digital twin of a road bike in a room, with the worn chain glowing and an info panel showing chain wear"></video>
+          <p class="badge"><span class="blink">⏳</span> Quest in progress · ends Feb 2027</p>
+          <h3>Bike Maintenance XR</h3>
+          <p class="muted">Build with AI: PICO Space Program hackathon</p>
+          <p>A mixed-reality bike maintenance app for PICO OS 6. A digital twin of a road bike stands in your room. Your ride data works out the wear on each component, and parts that need attention glow on the bike, with a to-do list and floating info panels.</p>
+          <p>Now building: a guided walkthrough for indexing the rear derailleur.</p>
+          <p class="chips">Unity 6 · PICO OS 6 SDK · Passthrough MR · Hand tracking · Blender</p>
+          <p class="links"><a href="https://pico-space-program.devpost.com/">Hackathon</a></p>
+        </div>
         <div class="card">
           <video src="media/lucky-rugby-7.mp4" poster="images/lucky-rugby-7.png" autoplay muted loop playsinline aria-label="Lucky Rugby 7 gameplay: kicking a rugby ball at the posts"></video>
           <h3>Lucky Rugby 7</h3>
